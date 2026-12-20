@@ -1,0 +1,532 @@
+结果数量: 2369 (20, 105, 287, 447, 483, 452, 326, 149, 56, 23, 10, 6, 2, 2, 1)
+最大频繁项集结果数量: 175
+支持度阈值：812 概率阈值：0.1 最大频繁概率阈值：0.05
+运行时间: 1649s
+最大占用内存: 70.00MB
+
+结果: 
+Items: 2 23 28 34 36 39 53 56 59 63 85 86 90 93 116 
+Count: 1728	FrequentProb: 0.998454	MaxFrequentProb: 0.998454
+ 
+Items: 1 24 34 36 38 48 53 58 85 86 90 94 102 110 
+Count: 1728	FrequentProb: 0.994734	MaxFrequentProb: 0.994734
+ 
+Items: 1 29 34 36 39 56 85 86 90 101 
+Count: 1584	FrequentProb: 0.350360	MaxFrequentProb: 0.350360
+ 
+Items: 34 36 59 63 76 85 86 90 93 
+Count: 1608	FrequentProb: 0.321029	MaxFrequentProb: 0.321029
+ 
+Items: 34 36 59 63 67 85 86 90 93 
+Count: 1608	FrequentProb: 0.360473	MaxFrequentProb: 0.360473
+ 
+Items: 23 34 36 59 76 85 86 90 93 
+Count: 1680	FrequentProb: 0.864709	MaxFrequentProb: 0.864709
+ 
+Items: 23 34 36 59 67 85 86 90 93 
+Count: 1680	FrequentProb: 0.888252	MaxFrequentProb: 0.888252
+ 
+Items: 1 24 34 36 61 66 85 86 90 
+Count: 1728	FrequentProb: 0.998193	MaxFrequentProb: 0.998193
+ 
+Items: 1 24 29 34 36 66 85 86 90 
+Count: 1584	FrequentProb: 0.324769	MaxFrequentProb: 0.324769
+ 
+Items: 1 24 29 34 36 61 85 86 90 
+Count: 1584	FrequentProb: 0.318990	MaxFrequentProb: 0.318990
+ 
+Items: 34 59 67 76 85 86 90 93 
+Count: 1688	FrequentProb: 0.914484	MaxFrequentProb: 0.914484
+ 
+Items: 34 59 63 67 76 85 86 93 
+Count: 1600	FrequentProb: 0.214592	MaxFrequentProb: 0.214592
+ 
+Items: 34 59 63 67 76 85 86 90 
+Count: 1724	FrequentProb: 0.998029	MaxFrequentProb: 0.998029
+ 
+Items: 34 36 67 76 85 86 90 93 
+Count: 1632	FrequentProb: 0.513181	MaxFrequentProb: 0.513181
+ 
+Items: 34 36 59 67 76 85 86 93 
+Count: 1592	FrequentProb: 0.119538	MaxFrequentProb: 0.119538
+ 
+Items: 34 36 59 67 76 85 86 90 
+Count: 1752	FrequentProb: 0.999131	MaxFrequentProb: 0.999131
+ 
+Items: 34 36 53 63 85 86 90 110 
+Count: 1800	FrequentProb: 0.999997	MaxFrequentProb: 0.999997
+ 
+Items: 34 36 53 59 85 86 90 110 
+Count: 1800	FrequentProb: 0.999998	MaxFrequentProb: 0.999998
+ 
+Items: 34 36 39 56 85 86 90 110 
+Count: 1656	FrequentProb: 0.886846	MaxFrequentProb: 0.886846
+ 
+Items: 24 34 53 76 85 86 90 94 
+Count: 1632	FrequentProb: 0.600944	MaxFrequentProb: 0.600944
+ 
+Items: 24 34 53 67 85 86 90 94 
+Count: 1632	FrequentProb: 0.763571	MaxFrequentProb: 0.763571
+ 
+Items: 23 34 63 76 85 86 90 93 
+Count: 1592	FrequentProb: 0.144461	MaxFrequentProb: 0.144461
+ 
+Items: 23 34 63 67 85 86 90 93 
+Count: 1592	FrequentProb: 0.169380	MaxFrequentProb: 0.169380
+ 
+Items: 23 34 59 63 76 85 86 93 
+Count: 1624	FrequentProb: 0.405897	MaxFrequentProb: 0.405897
+ 
+Items: 23 34 59 63 67 85 86 93 
+Count: 1624	FrequentProb: 0.448460	MaxFrequentProb: 0.448460
+ 
+Items: 23 34 36 63 76 85 86 93 
+Count: 1592	FrequentProb: 0.169782	MaxFrequentProb: 0.169782
+ 
+Items: 23 34 36 63 67 85 86 93 
+Count: 1592	FrequentProb: 0.197548	MaxFrequentProb: 0.197548
+ 
+Items: 23 34 36 59 63 76 85 86 
+Count: 1616	FrequentProb: 0.410346	MaxFrequentProb: 0.410346
+ 
+Items: 23 34 36 59 63 67 85 86 
+Count: 1616	FrequentProb: 0.424042	MaxFrequentProb: 0.424042
+ 
+Items: 23 34 36 39 76 85 86 93 
+Count: 1672	FrequentProb: 0.845432	MaxFrequentProb: 0.845432
+ 
+Items: 23 34 36 39 67 85 86 93 
+Count: 1672	FrequentProb: 0.871276	MaxFrequentProb: 0.871276
+ 
+Items: 23 34 36 39 59 76 85 86 
+Count: 1624	FrequentProb: 0.399350	MaxFrequentProb: 0.399350
+ 
+Items: 23 34 36 39 59 67 85 86 
+Count: 1624	FrequentProb: 0.412875	MaxFrequentProb: 0.412875
+ 
+Items: 6 34 36 39 56 85 86 90 
+Count: 1656	FrequentProb: 0.856430	MaxFrequentProb: 0.856430
+ 
+Items: 3 34 36 39 56 85 86 90 
+Count: 1656	FrequentProb: 0.943634	MaxFrequentProb: 0.943634
+ 
+Items: 2 34 39 67 76 85 86 90 
+Count: 1664	FrequentProb: 0.907362	MaxFrequentProb: 0.907362
+ 
+Items: 2 34 39 59 76 85 86 90 
+Count: 1664	FrequentProb: 0.881582	MaxFrequentProb: 0.881582
+ 
+Items: 2 34 39 59 67 85 86 90 
+Count: 1664	FrequentProb: 0.903130	MaxFrequentProb: 0.903130
+ 
+Items: 34 59 63 85 86 90 110 
+Count: 1712	FrequentProb: 0.986554	MaxFrequentProb: 0.986554
+ 
+Items: 34 53 67 76 85 86 90 
+Count: 1776	FrequentProb: 0.999990	MaxFrequentProb: 0.999990
+ 
+Items: 34 53 63 76 85 86 90 
+Count: 1632	FrequentProb: 0.633407	MaxFrequentProb: 0.633407
+ 
+Items: 34 53 63 67 85 86 90 
+Count: 1632	FrequentProb: 0.789249	MaxFrequentProb: 0.789249
+ 
+Items: 34 53 59 76 85 86 90 
+Count: 1632	FrequentProb: 0.614876	MaxFrequentProb: 0.614876
+ 
+Items: 34 53 59 67 85 86 90 
+Count: 1632	FrequentProb: 0.706556	MaxFrequentProb: 0.706556
+ 
+Items: 34 52 67 76 85 86 93 
+Count: 1648	FrequentProb: 0.686339	MaxFrequentProb: 0.686339
+ 
+Items: 34 52 59 67 76 85 86 
+Count: 1600	FrequentProb: 0.191694	MaxFrequentProb: 0.191694
+ 
+Items: 34 39 67 76 85 86 114 
+Count: 1588	FrequentProb: 0.227627	MaxFrequentProb: 0.227627
+ 
+Items: 34 39 63 76 85 86 90 
+Count: 1616	FrequentProb: 0.560762	MaxFrequentProb: 0.560762
+ 
+Items: 34 39 63 67 85 86 90 
+Count: 1616	FrequentProb: 0.604249	MaxFrequentProb: 0.604249
+ 
+Items: 34 39 59 76 85 86 93 
+Count: 1672	FrequentProb: 0.771315	MaxFrequentProb: 0.771315
+ 
+Items: 34 39 59 67 85 86 93 
+Count: 1672	FrequentProb: 0.804255	MaxFrequentProb: 0.804255
+ 
+Items: 34 39 59 67 76 85 86 
+Count: 1720	FrequentProb: 0.994507	MaxFrequentProb: 0.994507
+ 
+Items: 34 39 59 63 76 85 86 
+Count: 1624	FrequentProb: 0.647340	MaxFrequentProb: 0.647340
+ 
+Items: 34 39 59 63 67 85 86 
+Count: 1624	FrequentProb: 0.662213	MaxFrequentProb: 0.662213
+ 
+Items: 34 39 53 76 85 86 90 
+Count: 1632	FrequentProb: 0.769040	MaxFrequentProb: 0.769040
+ 
+Items: 34 39 53 67 85 86 90 
+Count: 1632	FrequentProb: 0.802581	MaxFrequentProb: 0.802581
+ 
+Items: 34 36 85 86 90 110 116 
+Count: 1760	FrequentProb: 0.999824	MaxFrequentProb: 0.999824
+ 
+Items: 34 36 67 85 86 90 110 
+Count: 1576	FrequentProb: 0.111652	MaxFrequentProb: 0.111652
+ 
+Items: 34 36 63 67 76 85 86 
+Count: 1664	FrequentProb: 0.906523	MaxFrequentProb: 0.906523
+ 
+Items: 34 36 59 63 85 86 110 
+Count: 1644	FrequentProb: 0.758121	MaxFrequentProb: 0.758121
+ 
+Items: 34 36 53 76 85 86 90 
+Count: 1728	FrequentProb: 0.987576	MaxFrequentProb: 0.987576
+ 
+Items: 34 36 53 67 85 86 90 
+Count: 1728	FrequentProb: 0.997565	MaxFrequentProb: 0.997565
+ 
+Items: 34 36 39 85 86 90 111 
+Count: 1608	FrequentProb: 0.571943	MaxFrequentProb: 0.571943
+ 
+Items: 34 36 39 52 85 86 90 
+Count: 2000	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 24 34 36 52 85 86 90 
+Count: 1568	FrequentProb: 0.235124	MaxFrequentProb: 0.235124
+ 
+Items: 23 34 67 76 85 86 93 
+Count: 1648	FrequentProb: 0.601117	MaxFrequentProb: 0.601117
+ 
+Items: 23 34 36 67 76 85 86 
+Count: 1592	FrequentProb: 0.132381	MaxFrequentProb: 0.132381
+ 
+Items: 11 34 36 56 85 86 90 
+Count: 1560	FrequentProb: 0.242555	MaxFrequentProb: 0.242555
+ 
+Items: 10 34 36 85 86 90 110 
+Count: 1724	FrequentProb: 0.999594	MaxFrequentProb: 0.999594
+ 
+Items: 10 34 36 63 85 86 90 
+Count: 1680	FrequentProb: 0.960945	MaxFrequentProb: 0.960945
+ 
+Items: 10 34 36 59 85 86 90 
+Count: 1920	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 10 34 36 59 63 85 86 
+Count: 1612	FrequentProb: 0.412394	MaxFrequentProb: 0.412394
+ 
+Items: 10 34 36 53 85 86 90 
+Count: 1728	FrequentProb: 0.996511	MaxFrequentProb: 0.996511
+ 
+Items: 10 34 36 39 85 86 90 
+Count: 1960	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 10 24 34 36 85 86 90 
+Count: 1576	FrequentProb: 0.253452	MaxFrequentProb: 0.253452
+ 
+Items: 6 34 36 53 85 86 90 
+Count: 1584	FrequentProb: 0.154491	MaxFrequentProb: 0.154491
+ 
+Items: 3 34 63 85 86 90 93 
+Count: 1592	FrequentProb: 0.239686	MaxFrequentProb: 0.239686
+ 
+Items: 3 34 59 85 86 90 93 
+Count: 1688	FrequentProb: 0.959712	MaxFrequentProb: 0.959712
+ 
+Items: 3 34 59 63 85 86 93 
+Count: 1596	FrequentProb: 0.236944	MaxFrequentProb: 0.236944
+ 
+Items: 3 34 59 63 85 86 90 
+Count: 1800	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 3 34 36 85 86 90 93 
+Count: 1616	FrequentProb: 0.406195	MaxFrequentProb: 0.406195
+ 
+Items: 3 34 36 63 85 86 90 
+Count: 1736	FrequentProb: 0.999628	MaxFrequentProb: 0.999628
+ 
+Items: 3 34 36 59 85 86 90 
+Count: 1856	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 3 34 36 59 63 85 86 
+Count: 1636	FrequentProb: 0.710961	MaxFrequentProb: 0.710961
+ 
+Items: 3 34 36 53 85 86 90 
+Count: 1584	FrequentProb: 0.178494	MaxFrequentProb: 0.178494
+ 
+Items: 2 34 63 76 85 86 90 
+Count: 1664	FrequentProb: 0.907941	MaxFrequentProb: 0.907941
+ 
+Items: 2 34 63 67 85 86 90 
+Count: 1688	FrequentProb: 0.980254	MaxFrequentProb: 0.980254
+ 
+Items: 2 34 59 76 85 86 93 
+Count: 1648	FrequentProb: 0.455106	MaxFrequentProb: 0.455106
+ 
+Items: 2 34 59 67 85 86 93 
+Count: 1648	FrequentProb: 0.498406	MaxFrequentProb: 0.498406
+ 
+Items: 2 34 59 67 76 85 86 
+Count: 1744	FrequentProb: 0.998652	MaxFrequentProb: 0.998652
+ 
+Items: 2 34 59 63 76 85 86 
+Count: 1672	FrequentProb: 0.926246	MaxFrequentProb: 0.926246
+ 
+Items: 2 34 59 63 67 85 86 
+Count: 1684	FrequentProb: 0.963092	MaxFrequentProb: 0.963092
+ 
+Items: 2 34 39 85 86 90 99 
+Count: 1600	FrequentProb: 0.471800	MaxFrequentProb: 0.471800
+ 
+Items: 2 34 39 85 86 90 98 
+Count: 1600	FrequentProb: 0.216689	MaxFrequentProb: 0.216689
+ 
+Items: 2 34 39 76 85 86 93 
+Count: 1600	FrequentProb: 0.114652	MaxFrequentProb: 0.114652
+ 
+Items: 2 34 39 67 85 86 93 
+Count: 1600	FrequentProb: 0.135851	MaxFrequentProb: 0.135851
+ 
+Items: 2 34 39 63 76 85 86 
+Count: 1744	FrequentProb: 0.999848	MaxFrequentProb: 0.999848
+ 
+Items: 2 34 39 63 67 85 86 
+Count: 1744	FrequentProb: 0.999882	MaxFrequentProb: 0.999882
+ 
+Items: 2 28 34 39 76 85 86 
+Count: 1760	FrequentProb: 0.999969	MaxFrequentProb: 0.999969
+ 
+Items: 2 28 34 39 67 85 86 
+Count: 1760	FrequentProb: 0.999977	MaxFrequentProb: 0.999977
+ 
+Items: 2 3 34 39 85 86 90 
+Count: 1600	FrequentProb: 0.351723	MaxFrequentProb: 0.351723
+ 
+Items: 1 34 36 52 85 86 90 
+Count: 1680	FrequentProb: 0.988118	MaxFrequentProb: 0.988118
+ 
+Items: 1 10 34 36 85 86 90 
+Count: 1656	FrequentProb: 0.923044	MaxFrequentProb: 0.923044
+ 
+Items: 1 3 34 36 85 86 90 
+Count: 1600	FrequentProb: 0.470775	MaxFrequentProb: 0.470775
+ 
+Items: 36 59 63 85 90 110 
+Count: 1652	FrequentProb: 0.773709	MaxFrequentProb: 0.773709
+ 
+Items: 34 76 85 86 90 110 
+Count: 1688	FrequentProb: 0.900284	MaxFrequentProb: 0.900284
+ 
+Items: 34 63 85 86 90 99 
+Count: 1632	FrequentProb: 0.896295	MaxFrequentProb: 0.896295
+ 
+Items: 34 59 85 86 90 99 
+Count: 1728	FrequentProb: 0.999884	MaxFrequentProb: 0.999884
+ 
+Items: 34 59 85 86 90 98 
+Count: 1680	FrequentProb: 0.859522	MaxFrequentProb: 0.859522
+ 
+Items: 34 39 85 86 90 114 
+Count: 1696	FrequentProb: 0.983930	MaxFrequentProb: 0.983930
+ 
+Items: 34 38 67 85 86 90 
+Count: 1640	FrequentProb: 0.646182	MaxFrequentProb: 0.646182
+ 
+Items: 34 38 59 85 86 90 
+Count: 1584	FrequentProb: 0.184888	MaxFrequentProb: 0.184888
+ 
+Items: 34 36 77 85 86 90 
+Count: 1872	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 34 36 76 85 86 110 
+Count: 1632	FrequentProb: 0.514571	MaxFrequentProb: 0.514571
+ 
+Items: 34 36 69 85 86 90 
+Count: 1872	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 28 34 67 85 86 90 
+Count: 1576	FrequentProb: 0.231442	MaxFrequentProb: 0.231442
+ 
+Items: 24 34 67 76 85 86 
+Count: 1824	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 24 34 63 85 86 90 
+Count: 1560	FrequentProb: 0.104822	MaxFrequentProb: 0.104822
+ 
+Items: 24 34 59 85 86 90 
+Count: 1608	FrequentProb: 0.631908	MaxFrequentProb: 0.631908
+ 
+Items: 24 34 52 56 85 86 
+Count: 1552	FrequentProb: 0.108822	MaxFrequentProb: 0.108822
+ 
+Items: 24 34 39 85 86 90 
+Count: 2064	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 24 34 39 52 85 86 
+Count: 1618	FrequentProb: 0.727843	MaxFrequentProb: 0.727843
+ 
+Items: 16 34 39 85 86 90 
+Count: 1576	FrequentProb: 0.135535	MaxFrequentProb: 0.135535
+ 
+Items: 13 34 53 85 86 90 
+Count: 1696	FrequentProb: 0.981702	MaxFrequentProb: 0.981702
+ 
+Items: 13 34 36 85 86 90 
+Count: 1728	FrequentProb: 0.993977	MaxFrequentProb: 0.993977
+ 
+Items: 11 34 39 85 86 90 
+Count: 1896	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 10 23 34 59 85 86 
+Count: 1592	FrequentProb: 0.118947	MaxFrequentProb: 0.118947
+ 
+Items: 9 34 76 85 86 90 
+Count: 1632	FrequentProb: 0.341859	MaxFrequentProb: 0.341859
+ 
+Items: 9 34 67 85 86 90 
+Count: 1632	FrequentProb: 0.471311	MaxFrequentProb: 0.471311
+ 
+Items: 9 34 67 76 85 86 
+Count: 1636	FrequentProb: 0.493754	MaxFrequentProb: 0.493754
+ 
+Items: 6 34 63 85 86 90 
+Count: 1634	FrequentProb: 0.707858	MaxFrequentProb: 0.707858
+ 
+Items: 6 34 59 85 86 90 
+Count: 1754	FrequentProb: 0.999922	MaxFrequentProb: 0.999922
+ 
+Items: 6 34 36 59 85 86 
+Count: 1620	FrequentProb: 0.597310	MaxFrequentProb: 0.597310
+ 
+Items: 6 24 34 85 86 90 
+Count: 1688	FrequentProb: 0.981475	MaxFrequentProb: 0.981475
+ 
+Items: 3 59 63 85 90 93 
+Count: 1604	FrequentProb: 0.323996	MaxFrequentProb: 0.323996
+ 
+Items: 3 36 59 85 90 93 
+Count: 1592	FrequentProb: 0.180916	MaxFrequentProb: 0.180916
+ 
+Items: 3 36 59 63 85 90 
+Count: 1604	FrequentProb: 0.344445	MaxFrequentProb: 0.344445
+ 
+Items: 3 34 85 86 90 110 
+Count: 1664	FrequentProb: 0.931578	MaxFrequentProb: 0.931578
+ 
+Items: 3 34 76 85 86 90 
+Count: 1880	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 3 34 67 85 86 90 
+Count: 1904	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 3 34 67 76 85 86 
+Count: 1672	FrequentProb: 0.920547	MaxFrequentProb: 0.920547
+ 
+Items: 3 34 39 59 85 86 
+Count: 1608	FrequentProb: 0.396997	MaxFrequentProb: 0.396997
+ 
+Items: 3 24 34 85 86 90 
+Count: 1880	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 2 3 34 59 85 86 
+Count: 1648	FrequentProb: 0.807206	MaxFrequentProb: 0.807206
+ 
+Items: 1 34 76 85 86 90 
+Count: 1608	FrequentProb: 0.203143	MaxFrequentProb: 0.203143
+ 
+Items: 1 34 67 85 86 90 
+Count: 1640	FrequentProb: 0.693879	MaxFrequentProb: 0.693879
+ 
+Items: 1 34 52 56 85 86 
+Count: 1568	FrequentProb: 0.283466	MaxFrequentProb: 0.283466
+ 
+Items: 1 34 36 67 85 86 
+Count: 1608	FrequentProb: 0.412037	MaxFrequentProb: 0.412037
+ 
+Items: 1 10 24 36 85 86 
+Count: 1564	FrequentProb: 0.190823	MaxFrequentProb: 0.190823
+ 
+Items: 59 85 90 93 99 
+Count: 1584	FrequentProb: 0.414026	MaxFrequentProb: 0.414026
+ 
+Items: 59 63 85 90 99 
+Count: 1584	FrequentProb: 0.435387	MaxFrequentProb: 0.435387
+ 
+Items: 10 34 56 85 86 
+Count: 1600	FrequentProb: 0.190561	MaxFrequentProb: 0.190561
+ 
+Items: 9 34 36 85 86 
+Count: 1740	FrequentProb: 0.993947	MaxFrequentProb: 0.993947
+ 
+Items: 6 34 85 86 110 
+Count: 1612	FrequentProb: 0.490152	MaxFrequentProb: 0.490152
+ 
+Items: 3 36 85 90 110 
+Count: 1576	FrequentProb: 0.194816	MaxFrequentProb: 0.194816
+ 
+Items: 3 34 52 85 86 
+Count: 1586	FrequentProb: 0.310717	MaxFrequentProb: 0.310717
+ 
+Items: 3 23 34 85 86 
+Count: 1616	FrequentProb: 0.328355	MaxFrequentProb: 0.328355
+ 
+Items: 2 11 34 85 86 
+Count: 1560	FrequentProb: 0.250387	MaxFrequentProb: 0.250387
+ 
+Items: 2 3 39 59 85 
+Count: 1584	FrequentProb: 0.146060	MaxFrequentProb: 0.146060
+ 
+Items: 1 24 52 85 86 
+Count: 1556	FrequentProb: 0.171838	MaxFrequentProb: 0.171838
+ 
+Items: 1 10 24 34 85 
+Count: 1554	FrequentProb: 0.113097	MaxFrequentProb: 0.113097
+ 
+Items: 52 59 85 93 
+Count: 1696	FrequentProb: 0.937002	MaxFrequentProb: 0.937002
+ 
+Items: 52 59 63 85 
+Count: 1636	FrequentProb: 0.700314	MaxFrequentProb: 0.700314
+ 
+Items: 36 52 59 85 
+Count: 1688	FrequentProb: 0.960217	MaxFrequentProb: 0.960217
+ 
+Items: 13 59 85 90 
+Count: 1612	FrequentProb: 0.310074	MaxFrequentProb: 0.310074
+ 
+Items: 9 36 85 90 
+Count: 1776	FrequentProb: 0.999391	MaxFrequentProb: 0.999391
+ 
+Items: 6 85 90 110 
+Count: 1592	FrequentProb: 0.258702	MaxFrequentProb: 0.258702
+ 
+Items: 6 36 85 110 
+Count: 1572	FrequentProb: 0.142940	MaxFrequentProb: 0.142940
+ 
+Items: 2 3 63 85 
+Count: 1576	FrequentProb: 0.136968	MaxFrequentProb: 0.136968
+ 
+Items: 9 63 85 
+Count: 1708	FrequentProb: 0.953345	MaxFrequentProb: 0.953345
+ 
+Items: 9 59 85 
+Count: 1708	FrequentProb: 0.980240	MaxFrequentProb: 0.980240
+ 
+Items: 9 24 85 
+Count: 1688	FrequentProb: 0.893641	MaxFrequentProb: 0.893641
+ 
+Items: 3 28 85 
+Count: 1556	FrequentProb: 0.107542	MaxFrequentProb: 0.107542
+ 
+Items: 2 52 85 
+Count: 1616	FrequentProb: 0.312402	MaxFrequentProb: 0.312402
+ 
+Items: 2 6 85 
+Count: 1596	FrequentProb: 0.234131	MaxFrequentProb: 0.234131
+ 

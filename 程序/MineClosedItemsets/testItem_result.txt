@@ -1,0 +1,156 @@
+结果数量: 30 (5, 10, 10, 5)
+其中需计算的结果数量: 16
+运行时间: 5s
+最大占用内存: 3.71MB
+
+结果: 
+Items: 1 
+Count: 4	ExpectSupport: 1.93	FrequentProb: 0.95
+LowerPound: 0.00	UpperPound: 0.14
+ClosedProb: 0.20
+
+Items: 2 
+Count: 4	ExpectSupport: 1.65	FrequentProb: 0.91
+LowerPound: 0.00	UpperPound: 0.10
+ClosedProb: 0.11
+
+Items: 3 
+Count: 4	ExpectSupport: 1.83	FrequentProb: 0.94
+LowerPound: 0.00	UpperPound: 0.12
+ClosedProb: 0.14
+
+Items: 4 
+Count: 4	ExpectSupport: 1.53	FrequentProb: 0.87
+LowerPound: 0.00	UpperPound: 0.09
+ClosedProb: 0.09
+
+Items: 5 
+Count: 4	ExpectSupport: 2.00	FrequentProb: 0.95
+LowerPound: 0.00	UpperPound: 0.16
+ClosedProb: 0.22
+
+Items: 1 2 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.87
+LowerPound: 0.00	UpperPound: 0.14
+ClosedProb: 0.25
+
+Items: 1 3 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.91
+LowerPound: 0.00	UpperPound: 0.18
+ClosedProb: 0.31
+
+Items: 1 4 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.81
+LowerPound: 0.00	UpperPound: 0.12
+ClosedProb: 0.20
+
+Items: 1 5 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.93
+LowerPound: 0.01	UpperPound: 0.25
+ClosedProb: 0.40
+
+Items: 2 3 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.85
+LowerPound: 0.00	UpperPound: 0.12
+ClosedProb: 0.23
+
+Items: 2 4 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.68
+LowerPound: 0.00	UpperPound: 0.07
+ClosedProb: 0.13
+
+Items: 2 5 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.88
+LowerPound: 0.00	UpperPound: 0.16
+ClosedProb: 0.28
+
+Items: 3 4 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.78
+LowerPound: 0.00	UpperPound: 0.10
+ClosedProb: 0.17
+
+Items: 3 5 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.92
+LowerPound: 0.00	UpperPound: 0.21
+ClosedProb: 0.34
+
+Items: 4 5 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.83
+LowerPound: 0.00	UpperPound: 0.14
+ClosedProb: 0.23
+
+Items: 1 2 3 
+Count: 2	ExpectSupport: 0.00	FrequentProb: 0.78
+LowerPound: 0.17	UpperPound: 0.17
+ClosedProb: 0.17
+
+Items: 1 2 4 
+Count: 2	ExpectSupport: 0.00	FrequentProb: 0.54
+LowerPound: 0.09	UpperPound: 0.09
+ClosedProb: 0.09
+
+Items: 1 2 5 
+Count: 2	ExpectSupport: 0.00	FrequentProb: 0.83
+LowerPound: 0.29	UpperPound: 0.29
+ClosedProb: 0.29
+
+Items: 1 3 4 
+Count: 2	ExpectSupport: 0.00	FrequentProb: 0.68
+LowerPound: 0.14	UpperPound: 0.14
+ClosedProb: 0.14
+
+Items: 1 3 5 
+Count: 2	ExpectSupport: 0.00	FrequentProb: 0.88
+LowerPound: 0.42	UpperPound: 0.42
+ClosedProb: 0.42
+
+Items: 1 4 5 
+Count: 2	ExpectSupport: 0.00	FrequentProb: 0.75
+LowerPound: 0.24	UpperPound: 0.24
+ClosedProb: 0.24
+
+Items: 2 3 4 
+Count: 2	ExpectSupport: 0.00	FrequentProb: 0.47
+LowerPound: 0.07	UpperPound: 0.07
+ClosedProb: 0.07
+
+Items: 2 3 5 
+Count: 2	ExpectSupport: 0.00	FrequentProb: 0.80
+LowerPound: 0.22	UpperPound: 0.22
+ClosedProb: 0.22
+
+Items: 2 4 5 
+Count: 2	ExpectSupport: 0.00	FrequentProb: 0.59
+LowerPound: 0.12	UpperPound: 0.12
+ClosedProb: 0.59
+
+Items: 3 4 5 
+Count: 2	ExpectSupport: 0.00	FrequentProb: 0.71
+LowerPound: 0.18	UpperPound: 0.18
+ClosedProb: 0.18
+
+Items: 1 2 3 4 
+Count: 1	ExpectSupport: 0.00	FrequentProb: 0.23
+LowerPound: 0.23	UpperPound: 0.23
+ClosedProb: 0.23
+
+Items: 1 2 3 5 
+Count: 1	ExpectSupport: 0.00	FrequentProb: 0.71
+LowerPound: 0.71	UpperPound: 0.71
+ClosedProb: 0.71
+
+Items: 1 2 4 5 
+Count: 1	ExpectSupport: 0.00	FrequentProb: 0.41
+LowerPound: 0.41	UpperPound: 0.41
+ClosedProb: 0.41
+
+Items: 1 3 4 5 
+Count: 1	ExpectSupport: 0.00	FrequentProb: 0.58
+LowerPound: 0.58	UpperPound: 0.58
+ClosedProb: 0.58
+
+Items: 2 3 4 5 
+Count: 1	ExpectSupport: 0.00	FrequentProb: 0.30
+LowerPound: 0.30	UpperPound: 0.30
+ClosedProb: 0.30
+

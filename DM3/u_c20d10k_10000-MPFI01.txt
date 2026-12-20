@@ -1,0 +1,19 @@
+频繁项集结果数量: 447 (11, 46, 101, 130, 101, 46, 11, 1)
+最大频繁项集结果数量: 4
+支持度阈值：3500 概率阈值：0.8 最大频繁概率阈值：0.6
+运行时间: 2799s
+最大占用内存: 35.05MB
+
+结果: 
+Items: 20 156 189 282 285 288 320 
+Count: 8168	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 20 156 239 282 285 288 320 
+Count: 7147	FrequentProb: 0.996901	MaxFrequentProb: 0.996901
+ 
+Items: 20 156 282 285 288 300 320 
+Count: 7191	FrequentProb: 0.999613	MaxFrequentProb: 0.999613
+ 
+Items: 20 156 282 285 288 310 315 320 
+Count: 7068	FrequentProb: 0.971653	MaxFrequentProb: 0.971653
+ 

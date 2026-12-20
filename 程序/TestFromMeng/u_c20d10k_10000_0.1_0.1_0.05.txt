@@ -1,0 +1,103 @@
+结果数量: 2936 (1, 1, 26, 113, 293, 504, 617, 590, 438, 241, 90, 20, 2)
+最大频繁项集结果数量: 32
+支持度阈值：1000 概率阈值：0.1 最大频繁概率阈值：0.05
+运行时间: 3081s
+最大占用内存: 92.82MB
+
+结果: 
+Items: 20 156 189 210 239 282 285 288 300 310 315 320 385 
+Count: 2003	FrequentProb: 0.476660	MaxFrequentProb: 0.476660
+ 
+Items: 20 156 189 209 239 282 285 288 300 310 315 320 383 
+Count: 2460	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 20 156 189 239 282 285 288 293 300 310 315 320 
+Count: 2212	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 20 156 189 239 278 282 285 288 300 310 315 320 
+Count: 2099	FrequentProb: 0.951611	MaxFrequentProb: 0.951611
+ 
+Items: 20 156 282 285 310 315 320 321 382 
+Count: 1949	FrequentProb: 0.369367	MaxFrequentProb: 0.369367
+ 
+Items: 20 156 213 282 285 310 320 321 382 
+Count: 1957	FrequentProb: 0.491509	MaxFrequentProb: 0.491509
+ 
+Items: 20 156 213 282 285 310 315 321 382 
+Count: 1919	FrequentProb: 0.131081	MaxFrequentProb: 0.131081
+ 
+Items: 20 156 213 282 285 288 320 321 382 
+Count: 2229	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 20 156 211 213 282 285 320 321 382 
+Count: 1982	FrequentProb: 0.624327	MaxFrequentProb: 0.624327
+ 
+Items: 20 156 189 239 271 282 285 288 320 
+Count: 1964	FrequentProb: 0.215201	MaxFrequentProb: 0.215201
+ 
+Items: 20 156 159 282 285 300 310 315 320 
+Count: 1938	FrequentProb: 0.157027	MaxFrequentProb: 0.157027
+ 
+Items: 20 156 159 282 285 288 310 315 320 
+Count: 2062	FrequentProb: 0.996113	MaxFrequentProb: 0.996113
+ 
+Items: 20 156 159 282 285 288 300 310 320 
+Count: 1932	FrequentProb: 0.120824	MaxFrequentProb: 0.120824
+ 
+Items: 20 156 159 189 239 282 285 288 320 
+Count: 2102	FrequentProb: 0.998208	MaxFrequentProb: 0.998208
+ 
+Items: 20 156 277 282 285 310 315 320 
+Count: 1992	FrequentProb: 0.851523	MaxFrequentProb: 0.851523
+ 
+Items: 20 156 277 282 285 288 310 320 
+Count: 1926	FrequentProb: 0.249203	MaxFrequentProb: 0.249203
+ 
+Items: 20 156 213 310 315 320 321 382 
+Count: 1918	FrequentProb: 0.117503	MaxFrequentProb: 0.117503
+ 
+Items: 20 156 213 285 315 320 321 382 
+Count: 1915	FrequentProb: 0.107018	MaxFrequentProb: 0.107018
+ 
+Items: 20 156 213 282 315 320 321 382 
+Count: 1916	FrequentProb: 0.118090	MaxFrequentProb: 0.118090
+ 
+Items: 20 156 159 282 285 288 300 315 
+Count: 1924	FrequentProb: 0.108569	MaxFrequentProb: 0.108569
+ 
+Items: 20 156 282 285 288 316 320 
+Count: 2118	FrequentProb: 0.999961	MaxFrequentProb: 0.999961
+ 
+Items: 20 156 282 285 288 294 320 
+Count: 1988	FrequentProb: 0.845458	MaxFrequentProb: 0.845458
+ 
+Items: 20 156 282 285 288 292 320 
+Count: 1985	FrequentProb: 0.407257	MaxFrequentProb: 0.407257
+ 
+Items: 20 156 279 282 285 288 320 
+Count: 1923	FrequentProb: 0.238829	MaxFrequentProb: 0.238829
+ 
+Items: 20 156 277 282 285 300 320 
+Count: 1960	FrequentProb: 0.384315	MaxFrequentProb: 0.384315
+ 
+Items: 20 156 269 282 285 288 320 
+Count: 2161	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 20 156 203 282 285 288 320 
+Count: 1961	FrequentProb: 0.118722	MaxFrequentProb: 0.118722
+ 
+Items: 20 156 189 279 282 285 320 
+Count: 1909	FrequentProb: 0.174754	MaxFrequentProb: 0.174754
+ 
+Items: 20 156 161 282 285 288 320 
+Count: 2036	FrequentProb: 0.942877	MaxFrequentProb: 0.942877
+ 
+Items: 20 156 159 189 282 310 320 
+Count: 1946	FrequentProb: 0.103861	MaxFrequentProb: 0.103861
+ 
+Items: 20 156 159 189 285 310 
+Count: 1950	FrequentProb: 0.118022	MaxFrequentProb: 0.118022
+ 
+Items: 20 156 292 310 
+Count: 1955	FrequentProb: 0.106726	MaxFrequentProb: 0.106726
+ 

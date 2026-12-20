@@ -1,0 +1,386 @@
+结果数量: 76 (8, 21, 24, 15, 8)
+其中需计算的结果数量: 2
+运行时间: 33843s
+最大占用内存: 12.46MB
+
+结果: 
+Items: 2 
+Count: 4208	ExpectSupport: 2109.17	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 24 
+Count: 4748	ExpectSupport: 2394.60	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 
+Count: 7914	ExpectSupport: 3978.44	FrequentProb: 0.02
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 
+Count: 6812	ExpectSupport: 3419.88	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 39 
+Count: 5612	ExpectSupport: 2831.69	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 59 
+Count: 5176	ExpectSupport: 2595.13	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 63 
+Count: 4936	ExpectSupport: 2483.03	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 85 
+Count: 8124	ExpectSupport: 4083.04	FrequentProb: 0.70
+LowerPound: 0.70	UpperPound: 0.70
+ClosedProb: 0.70
+
+Items: 2 85 
+Count: 4208	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 24 34 
+Count: 4538	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 24 85 
+Count: 4748	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 36 
+Count: 6602	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 39 
+Count: 5402	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 53 
+Count: 4608	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 59 
+Count: 4984	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 63 
+Count: 4744	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 67 
+Count: 4464	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 76 
+Count: 4384	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 85 
+Count: 7914	ExpectSupport: 0.00	FrequentProb: 0.02
+LowerPound: 0.02	UpperPound: 0.02
+ClosedProb: 0.02
+
+Items: 36 39 
+Count: 4556	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 59 
+Count: 4424	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 63 
+Count: 4184	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 85 
+Count: 6812	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 39 85 
+Count: 5612	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 59 63 
+Count: 4156	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 59 85 
+Count: 5176	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 63 85 
+Count: 4936	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 85 86 
+Count: 7924	ExpectSupport: 0.00	FrequentProb: 0.03
+LowerPound: 0.03	UpperPound: 0.03
+ClosedProb: 0.03
+
+Items: 85 90 
+Count: 7488	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 24 34 85 
+Count: 4538	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 24 85 86 
+Count: 4548	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 24 85 90 
+Count: 4408	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 36 39 
+Count: 4346	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 36 59 
+Count: 4232	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 36 85 
+Count: 6602	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 39 85 
+Count: 5402	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 53 85 
+Count: 4608	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 59 85 
+Count: 4984	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 63 85 
+Count: 4744	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 67 85 
+Count: 4464	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 76 85 
+Count: 4384	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 85 86 
+Count: 7906	ExpectSupport: 0.00	FrequentProb: 0.01
+LowerPound: 0.01	UpperPound: 0.01
+ClosedProb: 0.01
+
+Items: 34 85 90 
+Count: 7296	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 39 85 
+Count: 4556	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 59 85 
+Count: 4424	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 63 85 
+Count: 4184	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 85 86 
+Count: 6620	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 85 90 
+Count: 6464	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 39 85 86 
+Count: 5420	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 39 85 90 
+Count: 4976	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 59 63 85 
+Count: 4156	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 59 85 90 
+Count: 4736	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 63 85 90 
+Count: 4496	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 24 34 85 86 
+Count: 4530	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 24 34 85 90 
+Count: 4216	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 36 39 85 
+Count: 4346	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 36 59 85 
+Count: 4232	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 36 85 86 
+Count: 6602	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 39 85 86 
+Count: 5402	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 53 85 86 
+Count: 4608	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 59 85 86 
+Count: 4984	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 63 85 86 
+Count: 4744	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 67 85 86 
+Count: 4464	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 76 85 86 
+Count: 4384	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 85 86 90 
+Count: 7288	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 39 85 86 
+Count: 4364	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 39 85 90 
+Count: 4208	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 36 59 85 90 
+Count: 4128	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 24 34 85 86 90 
+Count: 4208	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 36 39 85 86 
+Count: 4346	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 36 59 85 86 
+Count: 4232	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 36 85 86 90 
+Count: 6272	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 39 85 86 90 
+Count: 4784	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 53 85 86 90 
+Count: 4608	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 59 85 86 90 
+Count: 4544	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+
+Items: 34 63 85 86 90 
+Count: 4304	ExpectSupport: 0.00	FrequentProb: 0.00
+LowerPound: 0.00	UpperPound: 0.00
+ClosedProb: 0.00
+

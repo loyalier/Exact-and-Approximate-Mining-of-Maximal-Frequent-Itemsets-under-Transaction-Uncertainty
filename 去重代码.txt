@@ -1,0 +1,67 @@
+bool insert_cmp2(Itemset current2){
+	//判断待插入项集是否被包含在现有结果集中
+	//true表示现有结果集中不含待插入项集，false表示现有结果集已经包含待插入数组
+	int n1 = (int)MFPItemsets.size();//结果集包含的项集个数
+	if (n1 == 0)        //现有结果集为空，则直接插入待插入项集
+		return true;     
+	int num2 = current2.getItemsSize();//待插入项集的元素个数
+	vector<int> b2 = current2.getItems();//表示待插入的项集元素
+	int i1 = num2;//索引，
+	//父集只可能是结果集中项集数量大于待插入项集数量的部分
+	for (i1; i1 < n1; i1++){//遍历结果数组,再对两个项集进行比对
+		int i2 = 0,j1 = 0, ct1 = 0;//i2表示结果项集中当前项集索引，j1表示待插入项集索引
+		//ct1表示待插入项集中已经被包含的元素个数
+		while (i2 < MFPItemsets[i1].getItemsSize() && j1 < num2){
+		//退出循环的条件是此层结果项集遍历完毕或者待插入项集遍历完毕
+			vector<int> a = MFPItemsets[i1].getItems();
+			if (a[i2] == b2[j1]){//比较数字时候的三种情况
+				ct1++;
+				i2++,j1++;
+			}
+			else if (a[i2] < b2[j1])
+				i2++;
+			else
+				j1++;
+		}
+			//if (j1 < num1)  //如果此时待插入项集遍历完毕，项集数量大于待插入项集的数量的结果集
+			//return true;              //也可能存在其父集;
+			if (i2 <= closedItemsets[i1][i2].getItemsSize() && ct1 == num2)
+				//if (j1 == ct1)
+				//假设存在父集，返回false；继续找，遍历完还不存在，则返回true；
+				//ct等于num表示待插入项集被包含于某一项集数量大于它的项集中，返回false
+				return false;
+		}
+	return true;
+}
+
+
+void select_MPFItemset(){
+	for (int i_m = 0; i_m < FPItemsts.size(); i_m++){ //i_m表示索引
+		//遍历FPItemsts进行最大频繁概率的计算
+		FPItemsts[i_m].MaxFProb = getClosedfigProb(FPItemsts[i_m]);
+
+		/**************************************************
+		2021.1.12修改，对结果项集中具有的包含项集进行处理，分为两种情况。
+		一是最大概率阈值小于等于频繁概率阈值，此时判定条件是MaxFProb和minProbab相等；
+		二是最大概率阈值大于频繁概率阈值，此时判定条件为插入前判断当前结果集中是否有其父集；
+		***************************************************/
+
+		if (minProb >= pft){//情况1
+			if (FPItemsts[i_m].MaxFProb == FPItemsts[i_m].frequentProb)
+				MFPItemsets.push_back(FPItemsts[i_m]);
+		}
+		//const double EPSINON = 0.00000001;//判断double类型数据是否相等，设置精度差
+		//double temp1 = FPItemsts[i_m].MaxFProb - pft;//记录当前最大频繁概率和阈值的比较
+		//if (abs(temp1) <= EPSINON)
+		//	MFPItemsets.push_back(FPItemsts[i_m]);
+		if (FPItemsts[i_m].MaxFProb >= pft)//满足阈值条件，第二种情况，此时需要临时保存结果
+			//之后进行相关操作，主要是对其进行插入判断
+			MFPItemsets_t.push_back(FPItemsts[i_m]);
+	}
+	if (minProb < pft){//插入某一项集之前判断结果项集中是否包含该项集
+		for (int i = MFPItemsets_t.size() - 1; i >= 0; i--){
+			if (insert_cmp2(MFPItemsets_t[i]))
+				MFPItemsets.push_back(MFPItemsets_t[i]);
+		}
+	}
+}

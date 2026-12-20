@@ -1,0 +1,49 @@
+结果数量: 7
+其中需计算的结果数量: 0
+支持度阈值：3 概率阈值：0.1 最大频繁概率阈值：0.005
+运行时间: 0s
+最大占用内存: 3.60MB
+
+结果: 
+Items: 1 
+Count: 4	ExpectSupport: 1.93	FrequentProb: 0.27
+ 
+Items: 2 
+Count: 4	ExpectSupport: 1.65	FrequentProb: 0.17
+ 
+Items: 3 
+Count: 4	ExpectSupport: 1.83	FrequentProb: 0.23
+ 
+Items: 4 
+Count: 4	ExpectSupport: 1.53	FrequentProb: 0.15
+ 
+Items: 5 
+Count: 4	ExpectSupport: 2.00	FrequentProb: 0.30
+ 
+Items: 1 5 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.17
+ 
+Items: 3 5 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.13
+ 
+Items: 1 
+Count: 4	ExpectSupport: 1.93	FrequentProb: 0.27
+
+Items: 2 
+Count: 4	ExpectSupport: 1.65	FrequentProb: 0.17
+
+Items: 3 
+Count: 4	ExpectSupport: 1.83	FrequentProb: 0.23
+
+Items: 4 
+Count: 4	ExpectSupport: 1.53	FrequentProb: 0.15
+
+Items: 5 
+Count: 4	ExpectSupport: 2.00	FrequentProb: 0.30
+
+Items: 1 5 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.17
+
+Items: 3 5 
+Count: 3	ExpectSupport: 0.00	FrequentProb: 0.13
+

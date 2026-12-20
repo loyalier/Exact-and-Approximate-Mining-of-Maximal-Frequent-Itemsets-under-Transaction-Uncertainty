@@ -1,0 +1,101 @@
+结果数量: 19 (1, 7, 6, 4, 1)
+其中需计算的结果数量: 0
+运行时间: 8142s
+最大占用内存: 8.18MB
+
+结果: 
+Items: 85 
+Count: 8124	ExpectSupport: 4083.04	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 34 85 
+Count: 7914	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 36 85 
+Count: 6812	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 39 85 
+Count: 5612	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 59 85 
+Count: 5176	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 63 85 
+Count: 4936	ExpectSupport: 0.00	FrequentProb: 0.93
+LowerPound: 0.93	UpperPound: 0.93
+ClosedProb: 0.93
+
+Items: 85 86 
+Count: 7924	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 85 90 
+Count: 7488	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 34 85 86 
+Count: 7906	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 34 85 90 
+Count: 7296	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 36 85 86 
+Count: 6620	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 36 85 90 
+Count: 6464	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 39 85 86 
+Count: 5420	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 39 85 90 
+Count: 4976	ExpectSupport: 0.00	FrequentProb: 0.99
+LowerPound: 0.99	UpperPound: 0.99
+ClosedProb: 0.99
+
+Items: 34 36 85 86 
+Count: 6602	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 34 39 85 86 
+Count: 5402	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 34 59 85 86 
+Count: 4984	ExpectSupport: 0.00	FrequentProb: 0.98
+LowerPound: 0.98	UpperPound: 0.98
+ClosedProb: 0.98
+
+Items: 34 85 86 90 
+Count: 7288	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+
+Items: 34 36 85 86 90 
+Count: 6272	ExpectSupport: 0.00	FrequentProb: 1.00
+LowerPound: 1.00	UpperPound: 1.00
+ClosedProb: 1.00
+

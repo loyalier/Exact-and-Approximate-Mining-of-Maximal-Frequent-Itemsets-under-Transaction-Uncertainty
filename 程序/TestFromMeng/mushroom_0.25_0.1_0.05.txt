@@ -1,0 +1,46 @@
+结果数量: 84 (8, 23, 26, 17, 9, 1)
+最大频繁项集结果数量: 13
+支持度阈值：2031 概率阈值：0.1 最大频繁概率阈值：0.05
+运行时间: 296s
+最大占用内存: 11.50MB
+
+结果: 
+Items: 34 36 39 85 86 90 
+Count: 4016	FrequentProb: 0.336496	MaxFrequentProb: 0.336496
+ 
+Items: 34 63 85 86 90 
+Count: 4304	FrequentProb: 0.999996	MaxFrequentProb: 0.999996
+ 
+Items: 34 59 85 86 90 
+Count: 4544	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 34 53 85 86 90 
+Count: 4608	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 34 36 63 85 86 
+Count: 3992	FrequentProb: 0.187643	MaxFrequentProb: 0.187643
+ 
+Items: 34 36 59 85 86 
+Count: 4232	FrequentProb: 0.999306	MaxFrequentProb: 0.999306
+ 
+Items: 24 34 85 86 90 
+Count: 4208	FrequentProb: 0.999268	MaxFrequentProb: 0.999268
+ 
+Items: 36 59 85 90 
+Count: 4128	FrequentProb: 0.888521	MaxFrequentProb: 0.888521
+ 
+Items: 34 76 85 86 
+Count: 4384	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 34 67 85 86 
+Count: 4464	FrequentProb: 1.000000	MaxFrequentProb: 1.000000
+ 
+Items: 2 34 85 86 
+Count: 4016	FrequentProb: 0.293006	MaxFrequentProb: 0.293006
+ 
+Items: 59 63 85 
+Count: 4156	FrequentProb: 0.974944	MaxFrequentProb: 0.974944
+ 
+Items: 85 110 
+Count: 4040	FrequentProb: 0.421129	MaxFrequentProb: 0.421129
+ 

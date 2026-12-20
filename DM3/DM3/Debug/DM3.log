@@ -1,0 +1,42 @@
+﻿生成启动时间为 2021/1/16 16:01:05。
+     1>项目“C:\Users\Administrator\Desktop\DM3\DM3\DM3.vcxproj”在节点 2 上(Rebuild 个目标)。
+       项目文件包含 ToolsVersion="12.0"。此工具集可能未知或缺失。在这种情况下，通过安装 MSBuild 的正确版本，或许可以解决此问题。否则，该 build 可能已因策略原因而被强制为某个特定 ToolsVersion。将该项目视为其已具有 ToolsVersion="4.0"。有关详细信息，请参阅 http://go.microsoft.com/fwlink/?LinkId=291333。
+     1>_PrepareForClean:
+         正在删除文件“Debug\DM3.lastbuildstate”。
+       InitializeBuildStatus:
+         正在对“Debug\DM3.unsuccessfulbuild”执行 Touch 任务。
+       ClCompile:
+         D:\Program files(x86)\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _LIB /D _UNICODE /D UNICODE /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Debug\\" /Fd"Debug\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt Itemset.cpp main.cpp
+         main.cpp
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(210): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(199): warning C4101: “n3”: 未引用的局部变量
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(199): warning C4101: “n2”: 未引用的局部变量
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(365): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(362): warning C4101: “n3”: 未引用的局部变量
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(361): warning C4101: “i3”: 未引用的局部变量
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(417): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(421): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(429): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(440): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(443): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(474): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(486): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(488): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(491): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(520): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(549): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+     1>c:\users\administrator\desktop\dm3\dm3\main.cpp(552): warning C4244: “初始化”: 从“time_t”转换到“long”，可能丢失数据
+         Itemset.cpp
+         正在生成代码...
+       Link:
+         D:\Program files(x86)\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\Administrator\Desktop\DM3\Debug\DM3.exe" /INCREMENTAL /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\Users\Administrator\Desktop\DM3\Debug\DM3.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\Administrator\Desktop\DM3\Debug\DM3.lib" /MACHINE:X86 Debug\Itemset.obj
+         Debug\main.obj
+         DM3.vcxproj -> C:\Users\Administrator\Desktop\DM3\Debug\DM3.exe
+       FinalizeBuildStatus:
+         正在删除文件“Debug\DM3.unsuccessfulbuild”。
+         正在对“Debug\DM3.lastbuildstate”执行 Touch 任务。
+     1>已完成生成项目“C:\Users\Administrator\Desktop\DM3\DM3\DM3.vcxproj”(Rebuild 个目标)的操作。
+
+生成成功。
+
+已用时间 00:00:01.32

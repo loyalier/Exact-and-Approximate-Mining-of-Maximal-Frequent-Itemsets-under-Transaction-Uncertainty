@@ -1,0 +1,40 @@
+﻿生成启动时间为 2021/1/15 17:04:16。
+     1>项目“C:\Users\Administrator\Desktop\程序\MineClosedItemsets\MineClosedItemsets\MineClosedItemsets.vcxproj”在节点 2 上(Rebuild 个目标)。
+       项目文件包含 ToolsVersion="12.0"。此工具集可能未知或缺失。在这种情况下，通过安装 MSBuild 的正确版本，或许可以解决此问题。否则，该 build 可能已因策略原因而被强制为某个特定 ToolsVersion。将该项目视为其已具有 ToolsVersion="4.0"。有关详细信息，请参阅 http://go.microsoft.com/fwlink/?LinkId=291333。
+     1>_PrepareForClean:
+         正在删除文件“Debug\MineClosedItemsets.lastbuildstate”。
+       InitializeBuildStatus:
+         正在创建“Debug\MineClosedItemsets.unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+       ClCompile:
+         D:\Program files(x86)\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _LIB /D _UNICODE /D UNICODE /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Debug\\" /Fd"Debug\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt Itemset.cpp MineFrequentClosedItemsets.cpp
+         MineFrequentClosedItemsets.cpp
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(241): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(269): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(457): warning C4018: “>=”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(647): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(651): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(659): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(670): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(673): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(707): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(719): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(721): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(724): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(786): warning C4018: “<”: 有符号/无符号不匹配
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(824): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(851): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+     1>c:\users\administrator\desktop\程序\minecloseditemsets\minecloseditemsets\minefrequentcloseditemsets.cpp(853): warning C4244: “初始化”: 从“time_t”转换到“long”，可能丢失数据
+         Itemset.cpp
+         正在生成代码...
+       Link:
+         D:\Program files(x86)\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\Administrator\Desktop\程序\MineClosedItemsets\Debug\MineClosedItemsets.exe" /INCREMENTAL /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\Users\Administrator\Desktop\程序\MineClosedItemsets\Debug\MineClosedItemsets.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\Administrator\Desktop\程序\MineClosedItemsets\Debug\MineClosedItemsets.lib" /MACHINE:X86 Debug\Itemset.obj
+         Debug\MineFrequentClosedItemsets.obj
+         MineClosedItemsets.vcxproj -> C:\Users\Administrator\Desktop\程序\MineClosedItemsets\Debug\MineClosedItemsets.exe
+       FinalizeBuildStatus:
+         正在删除文件“Debug\MineClosedItemsets.unsuccessfulbuild”。
+         正在对“Debug\MineClosedItemsets.lastbuildstate”执行 Touch 任务。
+     1>已完成生成项目“C:\Users\Administrator\Desktop\程序\MineClosedItemsets\MineClosedItemsets\MineClosedItemsets.vcxproj”(Rebuild 个目标)的操作。
+
+生成成功。
+
+已用时间 00:00:01.73

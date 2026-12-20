@@ -1,0 +1,25 @@
+结果数量: 6
+其中需计算的结果数量: 0
+支持度阈值：2437 概率阈值：0.1 最大频繁概率阈值：0.05
+运行时间: 257s
+最大占用内存: 9.82MB
+
+结果: 
+Items: 63 85 
+Count: 4936	FrequentProb: 0.93	MaxFrequentProb: 0.93
+ 
+Items: 39 85 90 
+Count: 4976	FrequentProb: 0.99	MaxFrequentProb: 0.77
+ 
+Items: 34 39 85 86 
+Count: 5402	FrequentProb: 1.00	MaxFrequentProb: 0.78
+ 
+Items: 34 59 85 86 
+Count: 4984	FrequentProb: 0.98	MaxFrequentProb: 0.98
+ 
+Items: 34 36 85 86 90 
+Count: 6272	FrequentProb: 1.00	MaxFrequentProb: 1.00
+ 
+Items: 34 39 85 86 90 
+Count: 4784	FrequentProb: 0.22	MaxFrequentProb: 0.22
+ 

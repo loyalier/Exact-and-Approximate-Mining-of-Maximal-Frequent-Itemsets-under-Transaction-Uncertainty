@@ -1,0 +1,44 @@
+import os
+
+program = "C:/Users/Administrator/Desktop/程序/MineClosedItemsets/Debug/MineClosedItemsets.exe"
+inputpath = "u_chess_3100.txt"  # 测试数据集
+
+minSupDouble = 0.40  # 相对支持度阈值
+minSupDouble_step = 0.05  # 步长
+
+while (minSupDouble < 0.60):
+    minProb = 0.45  # 频繁概率阈值
+    minProb_step = 0.05
+
+    while (minProb < 0.6):
+        pft = 0.1  # 最大概率阈值
+        pft_step = 0.1
+        while (pft < 0.5):
+            outputpath = inputpath[0:len(inputpath) - 4] + "_" + str('%.2f' % minSupDouble) + "_" + str(
+                '%.2f' % minProb) + "_" + str('%.2f' % pft) + ".txt"
+
+            chernoff_f = 1
+            outputpath1 = program[0:len(program) - 4] + "_" + "base_" + outputpath
+            print(
+                program + " " + inputpath + " " + outputpath + " " + str(minSupDouble) + " " + str(minProb) + " " + str(
+                    pft) + " " + str(chernoff_f))
+            os.system(
+                program + " " + inputpath + " " + outputpath + " " + str(minSupDouble) + " " + str(minProb) + " " + str(
+                    pft) + " " + str(chernoff_f))
+            print(outputpath1)
+
+            pft = pft + pft_step
+        minProb = minProb + minProb_step
+    minSupDouble = minSupDouble + minSupDouble_step
+
+
+
+################################################################################################
+以下为c++中主函数参数修改：
+	inputFilePath = argv[1];
+	outputFilePath = argv[2];
+	minSupDouble = atof(argv[3]);//支持度设置为事务数目的
+	minProb = atof(argv[4]);  //频繁阈值
+	pft = atof(argv[5]);      //最大概率阈值
+	chernoffChecking = atoi(argv[6]);
+################################################################################################
